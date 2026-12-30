@@ -1,11 +1,23 @@
-## <img src="https://q1.qlogo.cn/g?b=qq&nk=1510006135&s=640" width="40" height="40" style="border-radius: 50%; vertical-align: middle;"> CAPTAIN 1275
-
-> 华为开发者联盟社区牛人认证 | 2025 HarmonyOS创新赛 AI智能创新奖
 <div align="center">
+  <img src="https://q1.qlogo.cn/g?b=qq&nk=1510006135&s=640" width="112" alt="CAPTAIN 1275 头像" />
+
+  <h1>Hi, I'm CAPTAIN 1275 👋</h1>
+
+  <p><b>二次元一只 · HarmonyOS 开发者</b><br/>
+  专注 HarmonyOS 应用开发 / 仓颉 / AI / Web 全栈 / 运维</p>
+
+  <p>
+    <img src="https://img.shields.io/badge/华为开发者联盟-社区牛人-FF0000?style=flat-square&logo=huawei&logoColor=white" alt="华为开发者联盟社区牛人" />
+    <img src="https://img.shields.io/badge/华为仓颉社区-开发者-0078D7?style=flat-square&logo=huawei&logoColor=white" alt="华为仓颉社区开发者" />
+    <a href="mailto:captain1275@163.com"><img src="https://img.shields.io/badge/Email-captain1275%40163.com-0078D7?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  </p>
+
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=0078D7&width=600&lines=let+hi%3A+string+%3D+%22Hello+HarmonyOS%22%3B+待到山花烂漫时%3B+//+CAPTAIN+1275&center=true&size=22" alt="Typing SVG" />
+  </a>
+
   <img src="https://count.getloli.com/@CAPTAIN1275?name=CAPTAIN1275&theme=miku&padding=7&offset=0&align=center&scale=0.4&pixelated=1&darkmode=auto" alt="访客计数" />
 </div>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=0078D7&width=600&lines=let+hi%3A+string+%3D+%22Hello+HarmonyOS%22%3B+待到山花烂漫时%3B+//+CAPTAIN+1275&center=true&size=22)](https://git.io/typing-svg)
 
 ---
 
@@ -58,8 +70,6 @@
 ![DeepSeek](https://img.shields.io/badge/DeepSeek-3C5DFF?style=flat-square&logo=deepseek&logoColor=white)
   
 - **AI：**
- ![鸿蒙智能体](https://img.shields.io/badge/鸿蒙智能体-00A86B?style=flat-square&logo=harmonyos&logoColor=white)
- ![OpenClaw](https://img.shields.io/badge/OpenClaw-FF6600?style=flat-square&logo=openai&logoColor=white)
  ![DeepSeek](https://img.shields.io/badge/DeepSeek-3C5DFF?style=flat-square&logo=deepseek&logoColor=white)
 
 - **其他：**
@@ -87,8 +97,25 @@
 
 ---
 
-### 联系我
+## 📊 GitHub
 
-技术分享、项目合作、鸿蒙生态共建，欢迎通过 captain1275@163.com 联系我。
+<div align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=CAPTAIN1275&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CAPTAIN1275&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=CAPTAIN1275&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
 
-> “待到山花烂漫时”
+---
+
+## 📫 联系我
+
+技术分享、项目合作、鸿蒙生态共建，欢迎找我。
+
+<div align="center">
+  <a href="mailto:captain1275@163.com"><img src="https://img.shields.io/badge/Email-captain1275%40163.com-0078D7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/CAPTAIN1275"><img src="https://img.shields.io/badge/GitHub-CAPTAIN1275-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://gitcode.com/CAPTAIN1275"><img src="https://img.shields.io/badge/GitCode-CAPTAIN1275-0078D7?style=for-the-badge&logo=git&logoColor=white" alt="GitCode" /></a>
+</div>
+
+<p align="center"><br/><i>“待到山花烂漫时”</i></p>
